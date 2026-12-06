@@ -1,11 +1,13 @@
-# Shiro
+# Shiroini
+
+本仓库由前Shiro改编而来，虽然保留了Shiro的模样，但是对于API做了大改动。
 
 > [!IMPORTANT]
 > **Shiro 已进入维护模式，将停留在当前版本，不再添加新功能，仅修复关键 Bug。**
 >
 > 如果你正在寻找一个全新的个人博客前端，请关注 **[余白 / Yohaku](https://github.com/Innei/Yohaku)** — 一个独立的新项目，拥有全新的设计语言与视觉体系。完整代码需 [赞助](https://github.com/sponsors/Innei) 获取访问权限。
 >
-> **Shiro 要求 Mix Space Core 版本 == 10.x**，不兼容更高版本。
+> **Shiroini 已适配 mx-space/core 当前版本。** 本仓库要求的版本为 Mx-api v3（v12）及以上，如需兼容 mx-core v10（api v2）及更早版本，请使用 [Shiro](https://github.com/lldxlzy/shiro)。
 
 一个极简主义的个人网站主题，如纸的纯净，似雪的清新。
 
