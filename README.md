@@ -1,13 +1,11 @@
 # Shiroini
 
-本仓库由前Shiro改编而来，虽然保留了Shiro的模样，但是对于API做了大改动。
+Shiroini由Shiro改编而来，保留了Shiro的模样，并且适配了Mx-Api v3。
 
 > [!IMPORTANT]
-> **Shiro 已进入维护模式，将停留在当前版本，不再添加新功能，仅修复关键 Bug。**
 >
-> 如果你正在寻找一个全新的个人博客前端，请关注 **[余白 / Yohaku](https://github.com/Innei/Yohaku)** — 一个独立的新项目，拥有全新的设计语言与视觉体系。完整代码需 [赞助](https://github.com/sponsors/Innei) 获取访问权限。
->
-> **Shiroini 已适配 mx-space/core 当前版本。** 本仓库要求的版本为 Mx-api v3（v12）及以上，如需兼容 mx-core v10（api v2）及更早版本，请使用 [Shiro](https://github.com/lldxlzy/shiro)。
+> 本仓库要求的版本为 Mx-api v3（v12）及以上，如需兼容 mx-core v10（api v2）及更早版本，请使用 [Shiro](https://github.com/Innei/shiro)。
+> 我们急需yee点点测试员进行测试，欢迎积极提Issues~
 
 一个极简主义的个人网站主题，如纸的纯净，似雪的清新。
 
@@ -15,13 +13,12 @@
 
 ## :sparkles: 示例站点
 
-以下是一些使用 Shiro 主题的精美站点：
+以下是一些使用 Shiroini 主题的站点：
 
-- [静かな森](https://innei.in)
-- [可愛い松](https://blog.wibus.ren/)
+- [作者本人的小站（笑）][https://blog.ngny0n.top]
 
 
-欢迎体验 Shiro 带来的极简之美！
+欢迎体验 Shiroini 带来的极简之美！
 
 ## :rocket: 核心特性
 
@@ -52,6 +49,7 @@
 ## 📖 部署指南
 
 详细的部署教程请参考：https://mx-space.js.org/docs/themes/shiro/deploy
+（没错 其实我们是Shiro的改版，跟Shiro大差不差）
 
 感谢 @wibus-wee、@wuhang2003 等社区贡献者编写的详细文档。
 
